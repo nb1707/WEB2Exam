@@ -1,0 +1,117 @@
+/* /* ======================
+   Existing Styles
+====================== */
+.blue {
+  color: blue;
+}
+
+.blue-bg {
+  background: #2196F3;
+}
+
+.white {
+  color: white;
+}
+
+.red {
+  color: #f33;
+}
+
+.ffa-bg {
+  background: #ffa;
+}
+
+.note {
+  border-left: 4px solid #ff9800;
+}
+
+ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 20px;
+}
+
+form {
+  background: #fff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form input[type="submit"] {
+  background-color: #28a745;   /* Green button */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  width: 100%;
+}
+
+form input[type="submit"]:hover {
+  background-color: #218838;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+
+tr:nth-child(even) {
+  background-color: #f2f9ff;
+}
+
+/* Grade colors using classes instead of :contains */
+.grade-a {
+  color: green;
+  font-weight: bold;
+}
+
+.grade-b {
+  color: orange;
+  font-weight: bold;
+}
+
+.grade-c {
+  color: red;
+  font-weight: bold;
+}
+
+p {
+  text-align: left;
+  margin-top: 20px;
+  color: #777;
+}
